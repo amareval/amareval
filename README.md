@@ -16,6 +16,7 @@ Senior Product Manager • AI/Ads/Marketplaces • Shipping agents, DCO, and ret
 ### Recent
 - `golf-atx-bot` – book me my tee times you robot!
 - `ai-daily-planner` – organize my to-do and help me learn you robot!
+- `tell-my-story` – help me discover creators in an organic way you robot!
 
 ### About me
 - Sr. Product Manager (AI/Ads). Led creator monetization products at Snap ($5M ⟶ $150M ARR).
